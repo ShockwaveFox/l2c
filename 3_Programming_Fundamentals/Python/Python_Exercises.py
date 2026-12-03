@@ -200,3 +200,19 @@ if name != 'Jerry':
    total = float(portions * cost)
    print(f"The total cost is {total}")
    print("Next please!")
+
+# 25 - Order of magnitude - ask for a number and compare if it is smaller or bigger than other numbers
+number = int(input("Please type in a number: "))
+
+if number < 1000:
+    print("This number is smaller than 1000")
+
+if number < 100:
+    print("This number is smaller than 100")
+
+if number < 10:
+    print("This number is smaller than 10")
+
+print("Thank you!")
+
+# Ex 26 - 

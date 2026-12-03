@@ -104,3 +104,11 @@ AND browserType = "Desktop Browser"
 AND usererror.name = "e.target.className.includes is not a function"
 GROUP BY internalUserId, useraction.startTime
 ORDER BY COUNT(usererror.name) DESC
+
+-- Top 5 errors for browser type and application
+select name, COUNT(name) from usererror
+WHERE application is "TKMaxx**"
+AND usersession.browserType IS "*** Browser"
+GROUP BY name
+ORDER BY count(name) DESC
+LIMIT 5 

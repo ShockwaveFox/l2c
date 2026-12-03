@@ -448,3 +448,6 @@ if password == 'horse':
 # If the password is not horse, only the LAST print function will run
 print('This program has finished now, Thank you for your time.')
 ```
+
+#### Boolean values & Expressions
+- 
