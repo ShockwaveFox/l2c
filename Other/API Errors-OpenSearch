@@ -1,0 +1,13 @@
+API Errors
+API / integration	Error evidence	Status / code
+Gigya – accounts.login	HYB-0252 Error in Gigya API call accounts.login for country GB	401020 – Captcha Required
+Gigya – accounts.login	HYB-0252 Error in Gigya API call accounts.login	Error, code not shown
+Gigya – accounts.resetPassword	HYB-0252 Error in Gigya API call accounts.resetPassword	Error, code not shown
+Gigya – accounts.register	HYB-0252 Error in Gigya API call accounts.register	Error, code not shown
+Gigya – update password	HYB-0254 Error in Gigya update password call: Error in Gigya API call accounts.resetPassword for country GB	401030 – Old Password Used
+EMP Subscribe API	HYB-0365 EMP Subscribe API WebService Engine : Status code: 404 NOT_FOUND	404
+EMP Subscribe API	EMP Subscribe API WebService Engine: ResponseBad Request	Likely 400, but the pasted log doesn't explicitly give the numeric status
+EMP Get Subscriptions API	HYB-0365 Base Store tkmaxx-uk. Unable to connect to EMP Get Subscriptions API.	Connection failure
+EMP Newsletter Subscription API	HYB-0365 EMP NewsLetter Subscription exception ... Error sending Subscriber data to EMP API	Exception
+Experian Email Validation API	Experian API Error: API-URL: .../email/validate/v2, Status:408	408
+Loyalty API / authorization service	HYB-0142 Unable to connect to loyalty engine followed by an I/O error POSTing to /authorizationserver/oauth/token	Upstream failed to respond
