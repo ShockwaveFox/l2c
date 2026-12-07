@@ -450,4 +450,32 @@ print('This program has finished now, Thank you for your time.')
 ```
 
 #### Boolean values & Expressions
-- 
+- Conditions in conditional statements will always be True or False
+- E.G. - if a < 10 - if a is 3 the condition is true, if a is 30 it is false
+- Python usees the bool data type for Boolean values
+    - the only values that it has are True or False
+- Boolean expressions can be stored in variables
+```
+a = 3
+condition = a < 5
+print(condition)
+if condition:
+    print("a is less than 5")
+    ```
+- This gives the result
+```
+True
+a is less than 5
+```
+- The below only prints false - 
+```
+a = 9
+condition = a < 5
+print(condition)
+if condition:
+    print("a is less than 5")
+```
+```
+False
+```
+- This is because the if condition will only print if the result is true - if it is false it skips the indented code after it
