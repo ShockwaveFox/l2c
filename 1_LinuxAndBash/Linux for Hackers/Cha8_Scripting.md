@@ -41,3 +41,15 @@ echo "I cant believe it worked!!"
     - E.g. chmod 744 HelloAdam - this gives the owner execute rights on the file and everyone else read rights
 
 #### Executing the script
+- To run a script use the below comand
+    - ./HelloAdam
+    - . tells bash to run a script
+    - / ensures that bash only runs the file in the current directory and ignores any other files with the same name in other directories 
+
+#### Adding Input and Variables
+- Variables hold bits of data in memory and can be used again somewhere else
+- The data held in them can be changed
+- Strings (letters or words) and numbers can be held in variables
+- Adding variables can give a script a lot more functionality and usefulness
+
+```
