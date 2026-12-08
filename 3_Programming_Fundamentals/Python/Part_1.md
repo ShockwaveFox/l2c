@@ -461,7 +461,7 @@ condition = a < 5
 print(condition)
 if condition:
     print("a is less than 5")
-    ```
+```
 - This gives the result
 ```
 True
@@ -479,3 +479,4 @@ if condition:
 False
 ```
 - This is because the if condition will only print if the result is true - if it is false it skips the indented code after it
+- 
