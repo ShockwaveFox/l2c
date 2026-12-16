@@ -191,7 +191,7 @@ if number > 0:
 # Ex 24 - Soup or no soup - ask for a name and number of portions - if name is Jerry do nothing
 name = input("Please tell me your name: ")
 
-if name == 'Jerry':
+if name == "Jerry":
     print("Next please!")
 
 if name != 'Jerry':
@@ -215,4 +215,34 @@ if number < 10:
 
 print("Thank you!")
 
-# Ex 26 - 
+# Ex 26 - Calculator - ask a user for 2 numbers and an operator - if add, multiply or subtract calculate - other wise do nothing
+number1 = int(input("Please type first number: "))
+number2 = int(input("Please type second number: "))
+operation = input("Please input an operation: ")
+
+if operation == "add":
+    answer = (number1 + number2)
+    print(f"{number1} + {number2} = {answer}")
+
+if operation == "multiply":
+    answer = (number1 * number2)
+    print(f"{number1} * {number2} = {answer}")
+
+if operation == "subtract":
+    answer = (number1 - number2)
+    print(f"{number1} - {number2} = {answer}")
+
+# Ex 27 - Temperatures - Ask for temperature in Fahrenheit and convert to Celsius. If its below 0 in celcius, print out message
+# (f - 32) * 5 / 9
+fahrenheit = int(input("Please input temperature in Fahrenheit: "))
+celsius = ((fahrenheit - 32) * 5 / 9)
+
+if celsius > 0:
+    print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
+
+if celsius < 0:
+    print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
+    print("Brr! It's cold in here!")
+
+if celsius == 0:
+    print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
