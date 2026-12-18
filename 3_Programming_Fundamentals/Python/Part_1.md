@@ -246,7 +246,7 @@ print(number1 + number2 + number3)
     3. Division
     4. Addition
     5. Subtraction
-- Using brackets can change the order - calculations in brackets will be done first and then the rest follwing the above order
+- Using brackets can change the order - calculations in brackets will be done first and then the rest following the above order
 
 - An operand is a number - integer or float
 - They operand type will specify the results given
