@@ -1,13 +1,12 @@
-# (f - 32) * 5 / 9
-fahrenheit = int(input("Please input temperature in Fahrenheit: "))
-celsius = ((fahrenheit - 32) * 5 / 9)
+# Fix the program
+points = int(input("How many points are on your card? "))
 
-if celsius > 0:
-    print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
+if points <= 100:
+    points *= 1.1
+    print("Your bonus is 10 %")
 
-if celsius < 0:
-    print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
-    print("Brr! Its cold in here!")
+# if points > 100:
+    points *= 1.15
+    print("Your bonus is 15 %")
 
-if celsius == 0:
-    print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
+print("You now have", points, "points")

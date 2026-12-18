@@ -246,3 +246,32 @@ if celsius < 0:
 
 if celsius == 0:
     print(f"{fahrenheit} degrees Fahrenheit equals {celsius} degrees Celsius ")
+
+# Ex 28 - Daily Wages - ask for hourly wage, hours worked  and day of week. Print out daily wages (wage x hours) - Sundays are doubled.
+hourly_Wage = float(input("What is your hourly wage? "))
+hours_Worked = int(input("How many hours have you worked? "))
+day = input("What day of the week have you worked? ")
+daily_Wages = (hourly_Wage * hours_Worked)
+sunday_Hourly = (hourly_Wage * 2)
+sunday_Daily = (daily_Wages * 2)
+
+if day == "Sunday":
+   print(f"Daily Wages: {sunday_Daily} euros")
+
+if day != "Sunday":
+   print(f"Daily Wages: {daily_Wages} euros")
+
+# Ex 29 - Loyalty Bonus - Fix the code to properly calculate the 10 or 15% bonus for customers with less or more than 100 points on their card
+ORIGINAL CODE -
+# Fix the program
+points = int(input("How many points are on your card? "))
+if points < 100:
+    points *= 1.1
+    print("Your bonus is 10 %")
+
+if points >= 100:
+    points *= 1.15
+    print("Your bonus is 15 %")
+
+print("You now have", points, "points")
+#Fixed code
