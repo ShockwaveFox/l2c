@@ -479,4 +479,3 @@ if condition:
 False
 ```
 - This is because the if condition will only print if the result is true - if it is false it skips the indented code after it
-- 

@@ -11,25 +11,25 @@ print("Timo")
 print("Tuomas")
 
 # Ex 3 - Row your boat - print the lines correctly with punctuation
-print ('Row, row, row your boat,')
-print ('Gently down the stream.')
-print ('Merrily, merrily, merrily, merrily,')
-print ('Life is but a dream.')
+print ("Row, row, row your boat,")
+print ("Gently down the stream.")
+print ("Merrily, merrily, merrily, merrily,")
+print ("Life is but a dream.")
 
 # Ex 4 - Minutes in a year - write a program to calculate the minutes in a year
 print (60 * 24 * 365)
 
 # Ex 5 - Print some code - print out the print command
-print ('print("Hello there!")')
+print ("(print'Hello there!')")
 
 # Ex 6 - Name twice - print their name twice
-name = input('What is your name? ')
+name = input("What is your name? ")
 print (name)
 print (name)
 
 # Ex 7 - Name and exclamation marks - print twice with exclamation marks
-name = input('What is your name? ')
-print ('!' + name + '!' + name + '!')
+name = input("What is your name? ")
+print ("!" + name + "!" + name + "!")
 
 # Ex 8 - Name and address - ask for name and address and print info out
 first_Name = input('What is your first name? ')
@@ -262,7 +262,6 @@ if day != "Sunday":
    print(f"Daily Wages: {daily_Wages} euros")
 
 # Ex 29 - Loyalty Bonus - Fix the code to properly calculate the 10 or 15% bonus for customers with less or more than 100 points on their card
-ORIGINAL CODE -
 # Fix the program
 points = int(input("How many points are on your card? "))
 if points < 100:
@@ -274,4 +273,58 @@ if points >= 100:
     print("Your bonus is 15 %")
 
 print("You now have", points, "points")
-#Fixed code
+# Solution - ONLY SOLVED WITH HELP FROM CO-PILOT
+points = int(input("How many points on card? "))
+
+if points < 100:
+    bonus = 1.1
+    print("Your bonus is 10%")
+
+if points >= 100:
+    bonus = 1.15
+    print("Your bonus is 15%")
+
+total = points * bonus
+
+print(f"You have {total} points ")
+# A variable holding the bonus value for 10% or 15% for each "if" statement was added - then depending which "if" statement was True, the points variable was multiplied
+# against a bonus variable and stored in a total variable to be printed back on screen.
+# This ensures that both "if" statements are evaluated first to choose the correct bonus before calculating the final points total and bonus %.
+
+# Ex 30 - Ask for tomorrows weather and suggest clothing. Suggestions should change based on celsius temp (20, 15, 5) and if theres rain.
+print("What is the weather forecast tomorrow? ")
+temperature = int( input("What is the temperature tomorrow? "))
+rain = input("Is it due to rain tomorrow? ")
+
+if temperature >= 20:
+    print("Wear jeans and a T-shirt")
+
+if temperature <= 20:
+    print("Wear jeans and a T-shirt")
+    print("I recommend a jumper as well")
+
+if temperature <= 10:
+    print("Wear jeans and a T-shirt")
+    print("I recommend a jumper as well")
+    print("Take a jacket with you")
+
+if temperature <= 5:
+    print("Wear jeans and a T-shirt")
+    print("Make it a warm coat, actually")
+    print("I think gloves are in order")
+
+if rain == "yes":
+    print("Don't forget your umbrella!")
+
+# Ex 30 - write a program that asks for values and solves a quadratic equation of the form ax²+bx+c
+# VERY confusing exercise - dont understand the maths question fully and example was very unclear
+from math import sqrt
+
+a = int(input("Please give value a: "))
+b = int(input("Please give value b: "))
+c = int(input("Please give value c: "))
+
+x1 = (-b + sqrt(b**2 - 4*a*c))/(2*a)
+x2 = (-b - sqrt(b**2 - 4*a*c))/(2*a)
+
+print(f"The roots are {x1} and {x2}")

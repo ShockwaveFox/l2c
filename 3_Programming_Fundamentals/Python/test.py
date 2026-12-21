@@ -1,12 +1,10 @@
-# Fix the program
-points = int(input("How many points are on your card? "))
+from math import sqrt
 
-if points <= 100:
-    points *= 1.1
-    print("Your bonus is 10 %")
+a = int(input("Please give value a: "))
+b = int(input("Please give value b: "))
+c = int(input("Please give value c: "))
 
-# if points > 100:
-    points *= 1.15
-    print("Your bonus is 15 %")
+x1 = (-b + sqrt(b**2 - 4*a*c))/(2*a)
+x2 = (-b - sqrt(b**2 - 4*a*c))/(2*a)
 
-print("You now have", points, "points")
+print(f"The roots are {x1} and {x2}")
