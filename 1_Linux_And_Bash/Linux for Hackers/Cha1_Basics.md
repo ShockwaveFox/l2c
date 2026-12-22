@@ -63,6 +63,7 @@
 - grep - can search through a commands output for specific key words
     - output of a command needs to be piped into grep - pipe symbol |
     - E.G. ps aux | grep Fireforx (shows all running processes on a system and grep filters the output to show only Firefox processes)
+- realpath - can be used to show the full path of a directory or file in a directory
 
 #### Creating files
 - cat - cat uses the redirect (>) followed by a name for the file to create it

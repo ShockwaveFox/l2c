@@ -226,6 +226,11 @@ number3 = 3.62
 print(number1 + number2 + number3)
     7.37
 ```
+- floating points can be formatted to show only 2 decimals with f strings - :.2f will limit to 2 decimal places
+```
+print(f"90% of 1 rep max: {ninety:.2f}kg")
+90% of 1 rep max: 594.00kg
+```
 
 #### Arithmetic Operations
 - Python can use many different mathematical operators
